@@ -11,3 +11,7 @@ Here we will share our vision on how to build a robust automation testing projec
 [[Test|Test]]
 
 [[Test fragment|Test fragment]]
+
+## Code style
+
+[[General coding rules|General coding rules]]
