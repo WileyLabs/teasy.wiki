@@ -7,7 +7,7 @@ Page basically represents the entire browser window with all content. Therefore 
 
 Page class name should end with '**Page**' word e.g. _HomePage_, _LoginPage_, _SettingsPage_.
 
-### Methods
+### Action methods
 
 For better reusability and understandability of a code, it is recommended to stick to a limited number of keywords to start method names with. 
 
@@ -16,3 +16,9 @@ For better reusability and understandability of a code, it is recommended to sti
 * All **input text methods** should start with a word '**input**' and clearly define an object being input e.g. _inputFirstName_, _inputPassword_, _inputAnyNumber_.
 
 * All **select methods** should start with a word '**select**' and clearly define an object being selected e.g. _selectFirstOption_, _selectCountry_, _selectRandomYear_.
+
+### Check methods
+* All **check methods** should start with a word '**check**' and clearly define what is being checked e.g. _checkFirstName_, _checkImageIsLoaded_, _checkHeaderText_.
+
+All checks that verify that some element is visible on the screen should be named using the following pattern:
+**check{specify_element}IsDisplayed** e.g. _checkLoginButtonIsDisplayed_, _checkUserLinkIsDisplayed_. 
