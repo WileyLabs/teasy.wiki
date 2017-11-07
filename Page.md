@@ -22,3 +22,8 @@ For better reusability and understandability of a code, it is recommended to sti
 
 All checks that verify that some element is visible on the screen should be named using the following pattern:
 **check{specify_element}IsDisplayed** e.g. _checkLoginButtonIsDisplayed_, _checkUserLinkIsDisplayed_. 
+
+### Block methods
+
+* All **block methods** should start with a word '**get**' and end with a word '**Block**' and clearly define what block is being returned e.g.
+_getLoginBlock_, _getHeaderBlock_.
