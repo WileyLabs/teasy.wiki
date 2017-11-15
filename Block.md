@@ -2,4 +2,4 @@ Block class basically represents some area of a browser page. It contains all po
 
 All block classes should extend AbstractBlock class.
 
-Killer feature: all methods that provide elements (element(), elements(), domElement(), etc.) will automatically search only within **main elemnt** of a block.
+All methods that provide elements (`element(), elements(), domElement()`, etc.) will automatically search only within **main element** of a block.
