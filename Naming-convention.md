@@ -1,4 +1,3 @@
-# Naming conventions
 ### Class
 
 Page class name should end with '**Page**' word e.g. _HomePage_, _LoginPage_, _SettingsPage_.
