@@ -4,7 +4,7 @@ Page basically represents the entire browser window with all content. Therefore 
 
 Follow [single responsibility principle](https://en.wikipedia.org/wiki/Single_responsibility_principle) while developing page methods. Each method should represent **one action** that user can do on a page.
 
-**_Important:_** Grouping actions in a sequence is not a responsibility of a Page
+**_Important:_** Grouping actions in a sequence is _not_ a responsibility of a Page
 
 
 Сonsider
@@ -28,3 +28,6 @@ Instead of
         element(By.id("inputPassword").sendKeys("password");
         element(By.id("loginButton").click();
     }
+### Class
+
+Pages easily get overload with different actions and become quite hard to use and maintain. You don't want to grow a monster, do you? That's why you must keep all your Page classes less than **300** LoC.  
