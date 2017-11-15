@@ -30,4 +30,6 @@ Instead of
     }
 ### Class
 
-Pages easily get overload with different actions and become quite hard to use and maintain. You don't want to grow a monster, do you? That's why you must keep all your Page classes less than **300** LoC.  
+Pages easily get overload with different actions and become quite hard to use and maintain. You don't want to grow a monster, do you? That's why you must keep all your Page classes less than **300** LoC. 
+
+Splitting page into [blocks](https://github.com/WileyLabs/teasy/wiki/Block) (aka page objects) will help to keep your page nice and clean.
