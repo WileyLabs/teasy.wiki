@@ -1,4 +1,4 @@
-Page basically represents the entire browser window with all content. Therefore it should contain all possible actions that a user can do on a page.
+Page class basically represents the entire browser window with all content. It contains all possible actions and checks that a user can do on a page.
 
 ### Methods
 
