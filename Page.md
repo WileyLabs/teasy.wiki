@@ -1,5 +1,7 @@
 Page class basically represents the entire browser window with all content. It contains all possible actions and checks that a user can do on a page.
 
+All page classes should extend **AbstractPage**.
+
 ### Methods
 
 Follow [single responsibility principle](https://en.wikipedia.org/wiki/Single_responsibility_principle) while developing page methods. Each method should represent **one action** that user can do on a page.
