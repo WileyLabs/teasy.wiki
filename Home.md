@@ -1,6 +1,6 @@
 Welcome to the teasy wiki!
 
-Here we will share our vision on how to build a robust automation testing project based on our experience.
+Here you can find tips on how to build a robust automation testing project with teasy.
 
 ## Concepts
 
