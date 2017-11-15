@@ -2,6 +2,9 @@
 
 Page class name should end with '**Page**' word e.g. _HomePage_, _LoginPage_, _SettingsPage_.
 
+Block class name should end with '**Block**' word e.g. _LoginFormBlock_, _AuthorListBlock_, _ChangePasswordWindowBlock_.
+
+
 ### Action methods
 
 For better reusability and understandability of a code, it is recommended to stick to a limited number of keywords to start method names with. 
