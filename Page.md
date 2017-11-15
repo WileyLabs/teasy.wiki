@@ -1,6 +1,6 @@
 Page class basically represents the entire browser window with all content. It contains all possible actions and checks that a user can do on a page.
 
-All page classes should extend **AbstractPage**.
+All page classes should extend **AbstractPage** class.
 
 ### Methods
 
