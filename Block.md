@@ -17,3 +17,5 @@ To create a block a TeasyElement should be passed to its constructor from a Page
     }
 
 All methods that provide elements (`element(), elements(), domElement()`, etc.) will automatically search only within **main element** of a block.
+
+And don't let your Block grow into a monster. 300 LoC is a reasonable limit for a good block.
