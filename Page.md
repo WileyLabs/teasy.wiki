@@ -5,6 +5,7 @@ All page classes should extend **AbstractPage** class.
 ### Methods
 
 Follow [single responsibility principle](https://en.wikipedia.org/wiki/Single_responsibility_principle) while developing page methods. Each method should represent **one action** that user can do on a page.
+*Hint:* if method name contains "And" word in it - this is probably a good candidate for change.
 
 **_Important:_** Grouping actions in a sequence is _not_ a responsibility of a Page
 
