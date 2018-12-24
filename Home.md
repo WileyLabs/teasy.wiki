@@ -10,8 +10,6 @@ Here you can find tips on how to build a robust automation testing project with 
 
 [[Test|Test]]
 
-[[Test fragment|Test fragment]]
-
 ## Code style
 
 [[General coding rules|General coding rules]]
